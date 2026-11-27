@@ -1,0 +1,10 @@
+# build products (re-creatable with `python main.py`)
+media/
+media_build/
+renders/concat.txt
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# large lossless music file (re-create with `python tools/make_music.py`; the .m4a copy is committed)
+assets/music/background_music.wav

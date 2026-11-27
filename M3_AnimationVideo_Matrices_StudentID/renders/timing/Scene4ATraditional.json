@@ -1,0 +1,41 @@
+{
+ "duration": 25.9,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: Matrix multiplication: the familiar way"
+  },
+  {
+   "t": 0.6,
+   "label": "traditional method"
+  },
+  {
+   "t": 2.0,
+   "label": "caption: In school: take a ROW of the first and a COLUMN of the second."
+  },
+  {
+   "t": 3.0,
+   "label": "entry (1,1)"
+  },
+  {
+   "t": 10.7,
+   "label": "caption: Multiply matching pairs, then ADD the products: one answer entry."
+  },
+  {
+   "t": 11.2,
+   "label": "entry (2,1)"
+  },
+  {
+   "t": 14.53,
+   "label": "caption: Repeat for every entry: row 1 \u00d7 column 2, row 2 \u00d7 column 2 ..."
+  },
+  {
+   "t": 20.9,
+   "label": "caption: This works, but it builds the answer ONE ENTRY AT A TIME."
+  },
+  {
+   "t": 23.0,
+   "label": "caption: What if we want a whole COLUMN of the answer at once?"
+  }
+ ]
+}

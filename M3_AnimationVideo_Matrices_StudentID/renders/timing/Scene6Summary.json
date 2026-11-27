@@ -1,0 +1,37 @@
+{
+ "duration": 35.4,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: Three big ideas"
+  },
+  {
+   "t": 0.6,
+   "label": "takeaways"
+  },
+  {
+   "t": 1.4,
+   "label": "takeaway 1"
+  },
+  {
+   "t": 6.4,
+   "label": "takeaway 2"
+  },
+  {
+   "t": 11.4,
+   "label": "takeaway 3"
+  },
+  {
+   "t": 16.3,
+   "label": "table -> matrix -> menu"
+  },
+  {
+   "t": 21.2,
+   "label": "caption: A table becomes a matrix, and the matrix builds the whole menu."
+  },
+  {
+   "t": 24.9,
+   "label": "credits"
+  }
+ ]
+}

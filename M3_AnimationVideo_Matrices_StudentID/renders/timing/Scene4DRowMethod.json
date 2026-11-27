@@ -1,0 +1,61 @@
+{
+ "duration": 45.57,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: Row Multiplication"
+  },
+  {
+   "t": 0.6,
+   "label": "row method"
+  },
+  {
+   "t": 2.0,
+   "label": "caption: Same canteen, new viewpoint: look at the ROWS of A."
+  },
+  {
+   "t": 4.2,
+   "label": "caption: Row 1 = cost of every ingredient. Row 2 = calories. Row 3 = protein."
+  },
+  {
+   "t": 6.0,
+   "label": "cost row x B"
+  },
+  {
+   "t": 7.5,
+   "label": "caption: Place the cost row on the LEFT of B. Its entries say how much of each ROW of B to use."
+  },
+  {
+   "t": 13.93,
+   "label": "caption: 20 \u00d7 (rice row) + 60 \u00d7 (paneer row) + 30 \u00d7 (veg row)"
+  },
+  {
+   "t": 21.03,
+   "label": "caption: [20 60 30] B = [50 110 150]: the COST of all three dishes at once!"
+  },
+  {
+   "t": 23.83,
+   "label": "row 2 x B"
+  },
+  {
+   "t": 29.0,
+   "label": "caption: Same idea for calories ... and for protein: each uses the rows of B."
+  },
+  {
+   "t": 29.2,
+   "label": "row 3 x B"
+  },
+  {
+   "t": 34.37,
+   "label": "caption: Row by row we get EXACTLY the same AB as the column method!"
+  },
+  {
+   "t": 36.37,
+   "label": "two views"
+  },
+  {
+   "t": 42.37,
+   "label": "caption: Not unrelated tricks: two ways of organising the SAME product."
+  }
+ ]
+}

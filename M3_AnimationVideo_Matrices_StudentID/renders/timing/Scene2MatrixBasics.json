@@ -1,0 +1,73 @@
+{
+ "duration": 50.8,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: What is a matrix?"
+  },
+  {
+   "t": 0.6,
+   "label": "row of objects"
+  },
+  {
+   "t": 3.2,
+   "label": "caption: Things placed side by side, left to right, make a horizontal ROW."
+  },
+  {
+   "t": 4.7,
+   "label": "column of objects"
+  },
+  {
+   "t": 7.3,
+   "label": "caption: Things stacked from top to bottom make a vertical COLUMN."
+  },
+  {
+   "t": 9.4,
+   "label": "canteen table"
+  },
+  {
+   "t": 11.8,
+   "label": "caption: Row 1 (Cost): the cost of every ingredient."
+  },
+  {
+   "t": 14.6,
+   "label": "caption: Each row = one property: cost, calories, protein."
+  },
+  {
+   "t": 17.4,
+   "label": "caption: Column 1 (Rice): everything we know about rice."
+  },
+  {
+   "t": 20.2,
+   "label": "caption: Each column = one ingredient: rice, paneer, vegetables."
+  },
+  {
+   "t": 21.8,
+   "label": "definition"
+  },
+  {
+   "t": 23.4,
+   "label": "caption: A MATRIX is a rectangular arrangement of numbers in rows and columns."
+  },
+  {
+   "t": 25.4,
+   "label": "dimensions"
+  },
+  {
+   "t": 30.7,
+   "label": "caption: Dimensions are always written as  (number of rows) \u00d7 (number of columns)."
+  },
+  {
+   "t": 33.7,
+   "label": "entries a_ij"
+  },
+  {
+   "t": 35.7,
+   "label": "caption: Every entry has an address:  a<sub>ij</sub>  means row i, column j."
+  },
+  {
+   "t": 47.6,
+   "label": "caption: The position tells you the meaning. Every number has a job!"
+  }
+ ]
+}

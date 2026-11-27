@@ -1,0 +1,65 @@
+{
+ "duration": 40.1,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: Column Multiplication"
+  },
+  {
+   "t": 0.6,
+   "label": "column method"
+  },
+  {
+   "t": 2.0,
+   "label": "caption: Each COLUMN of A is a complete ingredient profile: cost, calories, protein."
+  },
+  {
+   "t": 3.5,
+   "label": "recipe card"
+  },
+  {
+   "t": 4.9,
+   "label": "caption: A recipe: 1 unit of rice, 0 paneer, 1 unit of vegetables."
+  },
+  {
+   "t": 8.7,
+   "label": "caption: Recipe vector v has 3 entries because A has 3 ingredients (3 columns)."
+  },
+  {
+   "t": 11.2,
+   "label": "Av = 1C1 + 0C2 + 1C3"
+  },
+  {
+   "t": 14.1,
+   "label": "caption: Rice column (C1), used 1 time."
+  },
+  {
+   "t": 17.7,
+   "label": "caption: Paneer column (C2), used 0 times."
+  },
+  {
+   "t": 19.7,
+   "label": "caption: 0 \u00d7 paneer column = nothing. Paneer adds nothing to this dish!"
+  },
+  {
+   "t": 23.9,
+   "label": "caption: Veg column (C3), used 1 time."
+  },
+  {
+   "t": 24.8,
+   "label": "add complete columns"
+  },
+  {
+   "t": 25.8,
+   "label": "caption: Now add the chosen complete columns, row by row."
+  },
+  {
+   "t": 33.3,
+   "label": "caption: The Rice-Veg Bowl costs \u20b950, has 280 calories and 7 g of protein."
+  },
+  {
+   "t": 36.4,
+   "label": "caption: We didn't juggle separate numbers: we combined COMPLETE COLUMNS using the recipe."
+  }
+ ]
+}

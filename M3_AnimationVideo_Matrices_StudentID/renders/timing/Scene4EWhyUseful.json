@@ -1,0 +1,29 @@
+{
+ "duration": 19.5,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: Why have three viewpoints?"
+  },
+  {
+   "t": 0.6,
+   "label": "why useful"
+  },
+  {
+   "t": 1.9,
+   "label": "caption: Want just one entry? Row \u00d7 column is the most direct."
+  },
+  {
+   "t": 5.6,
+   "label": "caption: Want one whole dish? Use the column way: A \u00d7 that one recipe."
+  },
+  {
+   "t": 9.3,
+   "label": "caption: Want one property for every dish? Use the row way: that row of A \u00d7 B."
+  },
+  {
+   "t": 12.3,
+   "label": "caption: Not 'always faster'. Each viewpoint answers a DIFFERENT question."
+  }
+ ]
+}

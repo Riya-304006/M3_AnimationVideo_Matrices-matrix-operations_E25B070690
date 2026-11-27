@@ -1,0 +1,49 @@
+{
+ "duration": 37.3,
+ "marks": [
+  {
+   "t": 0.0,
+   "label": "opening frame"
+  },
+  {
+   "t": 5.8,
+   "label": "canteen"
+  },
+  {
+   "t": 10.0,
+   "label": "caption: A busy canteen: rice, paneer, vegetables, tea and coffee."
+  },
+  {
+   "t": 12.0,
+   "label": "scattered notes"
+  },
+  {
+   "t": 15.6,
+   "label": "caption: The worker must track cost, calories and protein... it's a mess!"
+  },
+  {
+   "t": 18.1,
+   "label": "notes become a table"
+  },
+  {
+   "t": 22.9,
+   "label": "caption: Let's put it in a neat table: columns = ingredients, rows = properties."
+  },
+  {
+   "t": 26.0,
+   "label": "caption: How can we organise this and calculate without repeating the same work?"
+  },
+  {
+   "t": 28.5,
+   "label": "table becomes matrix"
+  },
+  {
+   "t": 31.1,
+   "label": "caption: Remove the lines, keep the numbers in place: that is a MATRIX!"
+  },
+  {
+   "t": 34.2,
+   "label": "caption: So... what does a matrix really represent?"
+  }
+ ]
+}

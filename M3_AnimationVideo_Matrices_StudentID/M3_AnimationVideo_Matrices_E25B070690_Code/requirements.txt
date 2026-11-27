@@ -1,0 +1,6 @@
+# Python 3.10 - 3.12 recommended (tested with Python 3.12.16 on macOS)
+# System packages also needed: ffmpeg, cairo, pango   (macOS: brew install ffmpeg cairo pango pkg-config)
+# No LaTeX installation is needed: all text is rendered with Manim's Text (Pango).
+manim==0.22.1
+numpy>=1.26
+reportlab>=4.0      # only for tools/make_storyboard.py

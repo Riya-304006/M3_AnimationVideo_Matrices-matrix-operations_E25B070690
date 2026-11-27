@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multiplication Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Multiplication Lab</h1>
+      <p class="sub">See matrix multiplication happen: complete columns, complete rows, and a whole recipe book.</p>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-mode="col" role="tab">1 · Column method</button>
+      <button class="tab" data-mode="row" role="tab">2 · Row method</button>
+      <button class="tab" data-mode="book" role="tab">3 · Recipe book</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" id="intro"></section>
+
+    <section class="controls" id="controls"></section>
+
+    <section class="stage">
+      <div class="equation" id="equation"></div>
+      <div class="validation" id="validation" hidden></div>
+      <div class="workspace" id="workspace"></div>
+    </section>
+
+    <section class="explain">
+      <div class="stepinfo"><span id="stepLabel">Step 0</span></div>
+      <p id="explanation"></p>
+      <div class="buttons">
+        <button id="prevBtn">◀ Previous step</button>
+        <button id="nextBtn" class="primary">Next step ▶</button>
+        <button id="resetBtn">↺ Reset steps</button>
+        <button id="exampleBtn" class="ghost">Restore canteen example</button>
+      </div>
+    </section>
+
+    <section class="details" id="details" hidden></section>
+
+    <footer>
+      <p>Every number is calculated live from the values you type: nothing is hard-coded.
+        Default example: the canteen from the video (A = ingredient profiles, B = recipe book).</p>
+      <p>Newton School of Technology · Mathematics-3 · Matrices &amp; Matrix Operations · AI assistance (Claude Code) used for development.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

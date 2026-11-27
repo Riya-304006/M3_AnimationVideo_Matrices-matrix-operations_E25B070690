@@ -1,0 +1,69 @@
+{
+ "duration": 42.1,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: A matrix on the right is a RECIPE BOOK"
+  },
+  {
+   "t": 0.6,
+   "label": "recipe book"
+  },
+  {
+   "t": 3.3,
+   "label": "caption: The canteen has a whole menu: three different recipes."
+  },
+  {
+   "t": 6.6,
+   "label": "caption: Each recipe becomes a column vector."
+  },
+  {
+   "t": 9.6,
+   "label": "caption: Place them side by side: a vector on the right is ONE recipe; a matrix is a RECIPE BOOK."
+  },
+  {
+   "t": 13.2,
+   "label": "caption: B's rows are rice, paneer, veg: exactly the columns of A. They match!"
+  },
+  {
+   "t": 15.0,
+   "label": "AB = [A r1 | A r2 | A r3]"
+  },
+  {
+   "t": 16.8,
+   "label": "caption: Each column of the answer = A \u00d7 one recipe (the column method!)."
+  },
+  {
+   "t": 18.3,
+   "label": "dish 1"
+  },
+  {
+   "t": 22.7,
+   "label": "caption: Dish 2: one unit of everything."
+  },
+  {
+   "t": 22.9,
+   "label": "dish 2"
+  },
+  {
+   "t": 28.4,
+   "label": "caption: Dish 3: no rice, 2 units of paneer, 1 of veg."
+  },
+  {
+   "t": 28.6,
+   "label": "dish 3"
+  },
+  {
+   "t": 33.9,
+   "label": "one column = one dish"
+  },
+  {
+   "t": 35.3,
+   "label": "caption: One column of AB = one complete finished dish: its cost, calories and protein."
+  },
+  {
+   "t": 38.9,
+   "label": "caption: One recipe vector makes one dish; one recipe matrix makes the whole menu!"
+  }
+ ]
+}

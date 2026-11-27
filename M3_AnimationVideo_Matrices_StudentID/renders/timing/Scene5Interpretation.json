@@ -1,0 +1,77 @@
+{
+ "duration": 38.9,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: Dimensions: when can we multiply?"
+  },
+  {
+   "t": 0.6,
+   "label": "dimensions of the canteen product"
+  },
+  {
+   "t": 2.0,
+   "label": "caption: Our canteen: a 3 \u00d7 3 matrix times a 3 \u00d7 3 matrix gives a 3 \u00d7 3 answer."
+  },
+  {
+   "t": 3.5,
+   "label": "general rule (m x n)(n x p) = (m x p)"
+  },
+  {
+   "t": 5.6,
+   "label": "caption: The first matrix's COLUMNS must equal the second matrix's ROWS (the inside numbers)."
+  },
+  {
+   "t": 9.0,
+   "label": "caption: The OUTSIDE numbers give the size of the answer: m \u00d7 p."
+  },
+  {
+   "t": 10.6,
+   "label": "meaning of the dimensions"
+  },
+  {
+   "t": 12.5,
+   "label": "caption: Each recipe needs an amount for EVERY ingredient: that is why the inner sizes match."
+  },
+  {
+   "t": 15.5,
+   "label": "caption: And the answer is a table of properties for each dish: the menu!"
+  },
+  {
+   "t": 18.8,
+   "label": "heading: When it does NOT work"
+  },
+  {
+   "t": 18.8,
+   "label": "incompatible dimensions"
+  },
+  {
+   "t": 21.4,
+   "label": "caption: A recipe book with only rice and paneer rows: how much vegetable? Unknown, so no product."
+  },
+  {
+   "t": 23.9,
+   "label": "AB vs BA"
+  },
+  {
+   "t": 26.3,
+   "label": "caption: Swapping the order changes the answer (and BA has no meaning in our canteen)."
+  },
+  {
+   "t": 30.1,
+   "label": "heading: Matrices you can see: binary images"
+  },
+  {
+   "t": 30.1,
+   "label": "binary image"
+  },
+  {
+   "t": 31.5,
+   "label": "caption: A black-and-white picture is just a grid of 0s and 1s: a matrix!"
+  },
+  {
+   "t": 35.7,
+   "label": "caption: Multiplying by U on the LEFT moves complete ROWS: the picture moves up."
+  }
+ ]
+}

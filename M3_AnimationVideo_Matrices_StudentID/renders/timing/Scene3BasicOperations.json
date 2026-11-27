@@ -1,0 +1,53 @@
+{
+ "duration": 41.47,
+ "marks": [
+  {
+   "t": 0.6,
+   "label": "heading: Matrix addition: combine matching information"
+  },
+  {
+   "t": 0.6,
+   "label": "addition"
+  },
+  {
+   "t": 3.0,
+   "label": "caption: Two store rooms record their tea and coffee packs in the same layout."
+  },
+  {
+   "t": 5.7,
+   "label": "caption: To get the total, add the numbers in MATCHING positions."
+  },
+  {
+   "t": 15.9,
+   "label": "caption: A + B = [[6, 3], [5, 7]]: e.g. 1 small tea pack + 5 small tea packs = 6."
+  },
+  {
+   "t": 17.9,
+   "label": "same size rule"
+  },
+  {
+   "t": 20.7,
+   "label": "caption: Both matrices must have the SAME dimensions, so every entry has a partner."
+  },
+  {
+   "t": 24.5,
+   "label": "heading: Scalar multiplication: scale everything"
+  },
+  {
+   "t": 24.5,
+   "label": "scalar multiplication"
+  },
+  {
+   "t": 26.8,
+   "label": "caption: Tomorrow the canteen wants DOUBLE of every item."
+  },
+  {
+   "t": 35.67,
+   "label": "caption: 2A: EVERY entry is multiplied by the same number, 2."
+  },
+  {
+   "t": 38.27,
+   "label": "caption: A single number that scales a matrix is called a SCALAR."
+  }
+ ]
+}
